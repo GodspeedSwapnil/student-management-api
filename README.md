@@ -153,7 +153,7 @@ Use Swagger UI to explore and test the available endpoints.
 - [x] Student ORM model
 - [x] Pydantic schemas
 - [x] Database table creation
-- [ ] Database-backed CRUD operations
+- [x] Database-backed CRUD operations
 - [ ] Improved error handling and validation
 - [ ] Authentication and authorization
 - [ ] Automated API testing using Pytest
